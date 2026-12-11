@@ -1,0 +1,155 @@
+[
+  {
+    "patient_id": "PT-1001",
+    "name": "Eleanor Vance",
+    "age": 64,
+    "gender": "Female",
+    "risk_level": "High",
+    "primary_physician": "Dr. Sarah Jenkins",
+    "last_visit": "2026-11-28",
+    "conditions": [
+      { "name": "Type 2 Diabetes Mellitus", "icd10": "E11.9", "status": "Active", "diagnosed": "2019-04-12" },
+      { "name": "Essential Hypertension", "icd10": "I10", "status": "Active", "diagnosed": "2018-09-03" },
+      { "name": "Diabetic Neuropathy", "icd10": "E11.40", "status": "Active", "diagnosed": "2024-06-18" }
+    ],
+    "symptoms": ["Peripheral tingling", "Fatigue", "Polydipsia"],
+    "medications": [
+      { "name": "Metformin", "dosage": "1000 mg", "frequency": "Twice daily", "status": "Active" },
+      { "name": "Lisinopril", "dosage": "20 mg", "frequency": "Once daily", "status": "Active" },
+      { "name": "Empagliflozin", "dosage": "10 mg", "frequency": "Once daily", "status": "Active" }
+    ],
+    "lab_results": [
+      { "test": "HbA1c", "value": 8.6, "unit": "%", "reference": "< 7.0", "status": "Abnormal", "date": "2026-11-26" },
+      { "test": "Fasting Glucose", "value": 184, "unit": "mg/dL", "reference": "70-99", "status": "Abnormal", "date": "2026-11-26" },
+      { "test": "eGFR", "value": 58, "unit": "mL/min/1.73m2", "reference": ">= 60", "status": "Borderline", "date": "2026-11-26" },
+      { "test": "Blood Pressure", "value": "146/88", "unit": "mmHg", "reference": "< 130/80", "status": "Abnormal", "date": "2026-11-28" }
+    ],
+    "document_ids": ["DOC-201", "DOC-204"]
+  },
+  {
+    "patient_id": "PT-1002",
+    "name": "Marcus Holloway",
+    "age": 52,
+    "gender": "Male",
+    "risk_level": "High",
+    "primary_physician": "Dr. Aravind Rao",
+    "last_visit": "2026-12-01",
+    "conditions": [
+      { "name": "Coronary Artery Disease", "icd10": "I25.10", "status": "Active", "diagnosed": "2022-02-14" },
+      { "name": "Hyperlipidemia", "icd10": "E78.5", "status": "Active", "diagnosed": "2020-11-10" },
+      { "name": "Type 2 Diabetes Mellitus", "icd10": "E11.65", "status": "Active", "diagnosed": "2023-07-22" }
+    ],
+    "symptoms": ["Exertional chest tightness", "Dyspnea on exertion"],
+    "medications": [
+      { "name": "Atorvastatin", "dosage": "40 mg", "frequency": "Once nightly", "status": "Active" },
+      { "name": "Aspirin", "dosage": "81 mg", "frequency": "Once daily", "status": "Active" },
+      { "name": "Metformin", "dosage": "500 mg", "frequency": "Twice daily", "status": "Active" }
+    ],
+    "lab_results": [
+      { "test": "LDL Cholesterol", "value": 148, "unit": "mg/dL", "reference": "< 70", "status": "Abnormal", "date": "2026-11-30" },
+      { "test": "Fasting Glucose", "value": 156, "unit": "mg/dL", "reference": "70-99", "status": "Abnormal", "date": "2026-11-30" },
+      { "test": "HbA1c", "value": 7.8, "unit": "%", "reference": "< 7.0", "status": "Abnormal", "date": "2026-11-30" },
+      { "test": "Troponin I", "value": 0.02, "unit": "ng/mL", "reference": "< 0.04", "status": "Normal", "date": "2026-12-01" }
+    ],
+    "document_ids": ["DOC-202"]
+  },
+  {
+    "patient_id": "PT-1003",
+    "name": "Priya Nair",
+    "age": 39,
+    "gender": "Female",
+    "risk_level": "Medium",
+    "primary_physician": "Dr. Emily Lin",
+    "last_visit": "2026-12-03",
+    "conditions": [
+      { "name": "Persistent Asthma", "icd10": "J45.30", "status": "Active", "diagnosed": "2015-03-19" },
+      { "name": "Allergic Rhinitis", "icd10": "J30.9", "status": "Active", "diagnosed": "2014-05-01" }
+    ],
+    "symptoms": ["Nocturnal wheezing", "Shortness of breath", "Dry cough"],
+    "medications": [
+      { "name": "Budesonide-Formoterol", "dosage": "160/4.5 mcg", "frequency": "Twice daily", "status": "Active" },
+      { "name": "Albuterol HFA", "dosage": "90 mcg", "frequency": "PRN", "status": "Active" },
+      { "name": "Cetirizine", "dosage": "10 mg", "frequency": "Once daily", "status": "Active" }
+    ],
+    "lab_results": [
+      { "test": "FEV1/FVC Ratio", "value": 0.68, "unit": "ratio", "reference": ">= 0.70", "status": "Abnormal", "date": "2026-12-03" },
+      { "test": "Blood Eosinophils", "value": 420, "unit": "cells/uL", "reference": "< 300", "status": "Abnormal", "date": "2026-12-03" },
+      { "test": "Fasting Glucose", "value": 89, "unit": "mg/dL", "reference": "70-99", "status": "Normal", "date": "2026-12-03" }
+    ],
+    "document_ids": ["DOC-203"]
+  },
+  {
+    "patient_id": "PT-1004",
+    "name": "Robert Chen",
+    "age": 71,
+    "gender": "Male",
+    "risk_level": "High",
+    "primary_physician": "Dr. Sarah Jenkins",
+    "last_visit": "2026-11-29",
+    "conditions": [
+      { "name": "Chronic Kidney Disease Stage 3b", "icd10": "N18.32", "status": "Active", "diagnosed": "2021-08-11" },
+      { "name": "Type 2 Diabetes Mellitus", "icd10": "E11.22", "status": "Active", "diagnosed": "2016-10-05" },
+      { "name": "Essential Hypertension", "icd10": "I10", "status": "Active", "diagnosed": "2014-01-20" }
+    ],
+    "symptoms": ["Ankle edema", "Fatigue", "Nocturia"],
+    "medications": [
+      { "name": "Insulin Glargine", "dosage": "24 units", "frequency": "Once nightly", "status": "Active" },
+      { "name": "Losartan", "dosage": "50 mg", "frequency": "Once daily", "status": "Active" },
+      { "name": "Furosemide", "dosage": "20 mg", "frequency": "Once daily", "status": "Active" }
+    ],
+    "lab_results": [
+      { "test": "eGFR", "value": 36, "unit": "mL/min/1.73m2", "reference": ">= 60", "status": "Abnormal", "date": "2026-11-28" },
+      { "test": "Serum Creatinine", "value": 1.92, "unit": "mg/dL", "reference": "0.7-1.3", "status": "Abnormal", "date": "2026-11-28" },
+      { "test": "Fasting Glucose", "value": 142, "unit": "mg/dL", "reference": "70-99", "status": "Abnormal", "date": "2026-11-28" },
+      { "test": "Potassium", "value": 5.3, "unit": "mEq/L", "reference": "3.5-5.0", "status": "Abnormal", "date": "2026-11-28" }
+    ],
+    "document_ids": ["DOC-205"]
+  },
+  {
+    "patient_id": "PT-1005",
+    "name": "Sofia Alvarez",
+    "age": 47,
+    "gender": "Female",
+    "risk_level": "Low",
+    "primary_physician": "Dr. Emily Lin",
+    "last_visit": "2026-12-04",
+    "conditions": [
+      { "name": "Hypothyroidism", "icd10": "E03.9", "status": "Controlled", "diagnosed": "2020-02-10" },
+      { "name": "Vitamin D Deficiency", "icd10": "E55.9", "status": "Active", "diagnosed": "2025-11-15" }
+    ],
+    "symptoms": ["Mild fatigue", "Cold intolerance"],
+    "medications": [
+      { "name": "Levothyroxine", "dosage": "75 mcg", "frequency": "Once daily", "status": "Active" },
+      { "name": "Cholecalciferol", "dosage": "2000 IU", "frequency": "Once daily", "status": "Active" }
+    ],
+    "lab_results": [
+      { "test": "TSH", "value": 2.4, "unit": "mIU/L", "reference": "0.4-4.0", "status": "Normal", "date": "2026-12-02" },
+      { "test": "25-OH Vitamin D", "value": 21, "unit": "ng/mL", "reference": "30-100", "status": "Abnormal", "date": "2026-12-02" },
+      { "test": "Fasting Glucose", "value": 92, "unit": "mg/dL", "reference": "70-99", "status": "Normal", "date": "2026-12-02" }
+    ],
+    "document_ids": ["DOC-206"]
+  },
+  {
+    "patient_id": "PT-1006",
+    "name": "David Kim",
+    "age": 58,
+    "gender": "Male",
+    "risk_level": "Medium",
+    "primary_physician": "Dr. Aravind Rao",
+    "last_visit": "2026-12-05",
+    "conditions": [
+      { "name": "Essential Hypertension", "icd10": "I10", "status": "Active", "diagnosed": "2019-06-30" },
+      { "name": "Prediabetes", "icd10": "R73.03", "status": "Active", "diagnosed": "2025-04-12" }
+    ],
+    "symptoms": ["Occasional morning headaches"],
+    "medications": [
+      { "name": "Amlodipine", "dosage": "5 mg", "frequency": "Once daily", "status": "Active" }
+    ],
+    "lab_results": [
+      { "test": "HbA1c", "value": 6.2, "unit": "%", "reference": "< 5.7", "status": "Borderline", "date": "2026-12-04" },
+      { "test": "Fasting Glucose", "value": 116, "unit": "mg/dL", "reference": "70-99", "status": "Abnormal", "date": "2026-12-04" },
+      { "test": "Blood Pressure", "value": "138/84", "unit": "mmHg", "reference": "< 130/80", "status": "Borderline", "date": "2026-12-05" }
+    ],
+    "document_ids": ["DOC-207"]
+  }
+]

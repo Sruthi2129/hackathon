@@ -1,0 +1,54 @@
+[
+  {
+    "agent_id": "clinical-triage",
+    "name": "Clinical Risk & Triage Agent",
+    "role": "Cohort Stratification & Urgent Escalation",
+    "model": "MedGemma-27B + Ontology Graph",
+    "status": "Active",
+    "description": "Evaluates lab abnormalities, active diagnoses, and medication interactions to prioritize high-risk patients requiring immediate clinical follow-up.",
+    "sample_prompts": [
+      "Summarize the highest-risk patients needing urgent follow-up this week.",
+      "Review Robert Chen's renal labs and current medications for safety risks.",
+      "Which diabetic patients have uncontrolled HbA1c above 7.5%?"
+    ]
+  },
+  {
+    "agent_id": "data-quality-auditor",
+    "name": "Data Doctor Reconciliation Agent",
+    "role": "Contradiction & Gap Resolution",
+    "model": "Ontology Validator + LLM Verifier",
+    "status": "Active",
+    "description": "Audits multi-source PDFs and Outlook clinical notes to detect dosage conflicts, missing guideline labs, and duplicate problem list entries.",
+    "sample_prompts": [
+      "Explain the Metformin dosage contradiction for Eleanor Vance.",
+      "List all missing clinical documentation gaps across the cohort.",
+      "Draft a clinician reconciliation note for open high-severity issues."
+    ]
+  },
+  {
+    "agent_id": "med-safety",
+    "name": "Medication & ICD Coding Agent",
+    "role": "Pharmacology & ICD-10 Verification",
+    "model": "MedGemma NER + ICD-10 Mapper",
+    "status": "Active",
+    "description": "Maps extracted clinical text to standardized ICD-10 codes and checks therapy alignment against disease guidelines.",
+    "sample_prompts": [
+      "Which medications are currently prescribed for Type 2 Diabetes across all patients?",
+      "Check if Marcus Holloway's lipid-lowering therapy aligns with CAD guidelines.",
+      "List all active ICD-10 codes extracted from uploaded documents."
+    ]
+  },
+  {
+    "agent_id": "knowledge-synthesizer",
+    "name": "Patient 360 Synthesis Agent",
+    "role": "Cross-Document Clinical Summarizer",
+    "model": "RAG + Knowledge Graph Traversal",
+    "status": "Active",
+    "description": "Synthesizes longitudinal patient briefs by combining PDF progress notes, lab panels, and knowledge graph relationships into a single concise view.",
+    "sample_prompts": [
+      "Generate a 360-degree clinical summary for Eleanor Vance.",
+      "Compare cardiometabolic risk profiles across Eleanor Vance, Marcus Holloway, and Robert Chen.",
+      "Summarize Priya Nair's pulmonary status and recent spirometry."
+    ]
+  }
+]

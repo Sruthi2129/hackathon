@@ -1,0 +1,80 @@
+[
+  {
+    "issue_id": "DD-001",
+    "patient_id": "PT-1001",
+    "patient_name": "Eleanor Vance",
+    "issue_type": "Contradiction",
+    "severity": "High",
+    "field": "Medication Dosage - Metformin",
+    "description": "Endocrinology Progress Note (DOC-201) prescribes Metformin 1000 mg BID, whereas Discharge Summary (DOC-204) lists Metformin 500 mg once daily.",
+    "source_a": "DOC-201 (2026-11-28): Metformin 1000 mg twice daily",
+    "source_b": "DOC-204 (2026-10-18): Metformin 500 mg once daily",
+    "suggested_correction": "Reconcile medication list to latest Endocrinology order: Metformin 1000 mg twice daily, and archive superseded discharge dosage.",
+    "status": "Open"
+  },
+  {
+    "issue_id": "DD-002",
+    "patient_id": "PT-1001",
+    "patient_name": "Eleanor Vance",
+    "issue_type": "Missing Information",
+    "severity": "High",
+    "field": "Drug Allergy Profile",
+    "description": "No allergy status (NKDA or specific allergens) is recorded across DOC-201 or DOC-204 despite recent addition of Empagliflozin.",
+    "source_a": "DOC-201: Allergies section absent",
+    "source_b": "DOC-204: Allergies field blank",
+    "suggested_correction": "Prompt clinician to confirm allergy history at next encounter and populate structured allergy ontology field.",
+    "status": "Open"
+  },
+  {
+    "issue_id": "DD-003",
+    "patient_id": "PT-1002",
+    "patient_name": "Marcus Holloway",
+    "issue_type": "Duplicate Information",
+    "severity": "Medium",
+    "field": "Diagnosis Entry - Hyperlipidemia",
+    "description": "Hyperlipidemia (E78.5) is recorded twice in the patient problem list with conflicting onset years (2020 vs 2021) from two imported PDFs.",
+    "source_a": "Problem List Entry #2: E78.5 (Onset 2020-11-10)",
+    "source_b": "DOC-202 Problem Extract: E78.5 (Onset 2021-01-05)",
+    "suggested_correction": "Merge duplicate E78.5 problem entries and retain earliest verified onset date (2020-11-10).",
+    "status": "Open"
+  },
+  {
+    "issue_id": "DD-004",
+    "patient_id": "PT-1004",
+    "patient_name": "Robert Chen",
+    "issue_type": "Missing Information",
+    "severity": "High",
+    "field": "Urine Albumin-to-Creatinine Ratio (uACR)",
+    "description": "Patient has CKD Stage 3b (N18.32) and Type 2 Diabetes (E11.22), but no uACR lab value has been documented in the past 12 months.",
+    "source_a": "DOC-205: BMP & eGFR present; uACR missing",
+    "source_b": "KDIGO Guideline: Annual uACR required for diabetic CKD",
+    "suggested_correction": "Order spot urine albumin-to-creatinine ratio (uACR) and link result to CKD progression tracker.",
+    "status": "Open"
+  },
+  {
+    "issue_id": "DD-005",
+    "patient_id": "PT-1003",
+    "patient_name": "Priya Nair",
+    "issue_type": "Data Quality Issue",
+    "severity": "Low",
+    "field": "Smoking Status Coding",
+    "description": "Free-text note states 'non-smoker' without standardized SNOMED-CT / ICD smoking status code.",
+    "source_a": "DOC-203 Social History: 'patient is a non-smoker'",
+    "source_b": "Ontology Validator: Missing structured tobacco exposure code",
+    "suggested_correction": "Map 'non-smoker' to standardized SNOMED-CT concept 266919005 (Never smoker).",
+    "status": "Open"
+  },
+  {
+    "issue_id": "DD-006",
+    "patient_id": "PT-1006",
+    "patient_name": "David Kim",
+    "issue_type": "Contradiction",
+    "severity": "Medium",
+    "field": "Glycemic Classification",
+    "description": "Preventive note header lists 'No diabetes history' while problem list and labs document Prediabetes (R73.03, HbA1c 6.2%, Fasting Glucose 116 mg/dL).",
+    "source_a": "DOC-207 Header: 'No diabetes history'",
+    "source_b": "DOC-207 Labs: HbA1c 6.2%, Fasting Glucose 116 mg/dL",
+    "suggested_correction": "Update clinical summary header to explicitly reflect active Prediabetes (R73.03).",
+    "status": "Open"
+  }
+]

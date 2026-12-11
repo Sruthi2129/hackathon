@@ -1,0 +1,149 @@
+[
+  {
+    "document_id": "DOC-201",
+    "filename": "Eleanor_Vance_Endocrinology_Note_Nov2026.pdf",
+    "patient_id": "PT-1001",
+    "patient_name": "Eleanor Vance",
+    "document_type": "Endocrinology Progress Note",
+    "source": "PDF Upload",
+    "uploaded_at": "2026-11-28 09:42",
+    "pages": 4,
+    "status": "Completed",
+    "pipeline_stage": "Indexed in Knowledge Graph",
+    "entities_extracted": 18,
+    "confidence_score": 0.96,
+    "summary": "Follow-up for uncontrolled Type 2 Diabetes Mellitus (HbA1c 8.6%, fasting glucose 184 mg/dL) with active peripheral diabetic neuropathy. Empagliflozin 10 mg daily added to Metformin 1000 mg BID.",
+    "extracted_entities": {
+      "conditions": ["Type 2 Diabetes Mellitus (E11.9)", "Diabetic Neuropathy (E11.40)", "Essential Hypertension (I10)"],
+      "symptoms": ["Peripheral tingling", "Fatigue", "Polydipsia"],
+      "medications": ["Metformin 1000 mg BID", "Empagliflozin 10 mg QD", "Lisinopril 20 mg QD"],
+      "labs": ["HbA1c: 8.6%", "Fasting Glucose: 184 mg/dL", "eGFR: 58 mL/min"]
+    }
+  },
+  {
+    "document_id": "DOC-202",
+    "filename": "Marcus_Holloway_Cardiology_Consult_Dec2026.pdf",
+    "patient_id": "PT-1002",
+    "patient_name": "Marcus Holloway",
+    "document_type": "Cardiology Consultation",
+    "source": "Outlook Ingestion",
+    "uploaded_at": "2026-12-01 14:15",
+    "pages": 6,
+    "status": "Completed",
+    "pipeline_stage": "Indexed in Knowledge Graph",
+    "entities_extracted": 21,
+    "confidence_score": 0.94,
+    "summary": "Cardiology review for exertional chest tightness. Troponin I normal (0.02 ng/mL), LDL elevated at 148 mg/dL despite Atorvastatin 40 mg. Fasting glucose 156 mg/dL noted.",
+    "extracted_entities": {
+      "conditions": ["Coronary Artery Disease (I25.10)", "Hyperlipidemia (E78.5)", "Type 2 Diabetes Mellitus (E11.65)"],
+      "symptoms": ["Exertional chest tightness", "Dyspnea on exertion"],
+      "medications": ["Atorvastatin 40 mg QHS", "Aspirin 81 mg QD", "Metformin 500 mg BID"],
+      "labs": ["LDL: 148 mg/dL", "Fasting Glucose: 156 mg/dL", "HbA1c: 7.8%", "Troponin I: 0.02 ng/mL"]
+    }
+  },
+  {
+    "document_id": "DOC-203",
+    "filename": "Priya_Nair_Pulmonology_Spirometry_Dec2026.pdf",
+    "patient_id": "PT-1003",
+    "patient_name": "Priya Nair",
+    "document_type": "Pulmonology & Lab Report",
+    "source": "PDF Upload",
+    "uploaded_at": "2026-12-03 11:08",
+    "pages": 3,
+    "status": "Completed",
+    "pipeline_stage": "Indexed in Knowledge Graph",
+    "entities_extracted": 14,
+    "confidence_score": 0.95,
+    "summary": "Spirometry confirms mild obstructive pattern (FEV1/FVC 0.68) with elevated blood eosinophils (420 cells/uL). Continued Budesonide-Formoterol controller therapy.",
+    "extracted_entities": {
+      "conditions": ["Persistent Asthma (J45.30)", "Allergic Rhinitis (J30.9)"],
+      "symptoms": ["Nocturnal wheezing", "Shortness of breath", "Dry cough"],
+      "medications": ["Budesonide-Formoterol 160/4.5 mcg BID", "Albuterol HFA PRN", "Cetirizine 10 mg QD"],
+      "labs": ["FEV1/FVC: 0.68", "Blood Eosinophils: 420 cells/uL", "Fasting Glucose: 89 mg/dL"]
+    }
+  },
+  {
+    "document_id": "DOC-204",
+    "filename": "Eleanor_Vance_PrimaryCare_Discharge_Oct2026.pdf",
+    "patient_id": "PT-1001",
+    "patient_name": "Eleanor Vance",
+    "document_type": "Discharge Summary",
+    "source": "Outlook Ingestion",
+    "uploaded_at": "2026-11-29 16:30",
+    "pages": 5,
+    "status": "Completed",
+    "pipeline_stage": "Data Doctor Flagged",
+    "entities_extracted": 16,
+    "confidence_score": 0.91,
+    "summary": "Prior outpatient discharge summary lists Metformin 500 mg daily (conflicting with Endocrinology note of 1000 mg BID) and omits allergy documentation.",
+    "extracted_entities": {
+      "conditions": ["Type 2 Diabetes Mellitus (E11.9)", "Essential Hypertension (I10)"],
+      "symptoms": ["Fatigue"],
+      "medications": ["Metformin 500 mg QD", "Lisinopril 20 mg QD"],
+      "labs": ["HbA1c: 8.4%"]
+    }
+  },
+  {
+    "document_id": "DOC-205",
+    "filename": "Robert_Chen_Nephrology_Panel_Nov2026.pdf",
+    "patient_id": "PT-1004",
+    "patient_name": "Robert Chen",
+    "document_type": "Nephrology Lab & Summary",
+    "source": "PDF Upload",
+    "uploaded_at": "2026-11-29 18:05",
+    "pages": 5,
+    "status": "Completed",
+    "pipeline_stage": "Indexed in Knowledge Graph",
+    "entities_extracted": 19,
+    "confidence_score": 0.97,
+    "summary": "CKD Stage 3b monitoring with eGFR 36 mL/min, creatinine 1.92 mg/dL, and elevated potassium (5.3 mEq/L) while on Losartan 50 mg. Insulin Glargine continued.",
+    "extracted_entities": {
+      "conditions": ["Chronic Kidney Disease Stage 3b (N18.32)", "Type 2 Diabetes Mellitus (E11.22)", "Essential Hypertension (I10)"],
+      "symptoms": ["Ankle edema", "Fatigue", "Nocturia"],
+      "medications": ["Insulin Glargine 24 units QHS", "Losartan 50 mg QD", "Furosemide 20 mg QD"],
+      "labs": ["eGFR: 36 mL/min", "Creatinine: 1.92 mg/dL", "Potassium: 5.3 mEq/L", "Fasting Glucose: 142 mg/dL"]
+    }
+  },
+  {
+    "document_id": "DOC-206",
+    "filename": "Sofia_Alvarez_Annual_Wellness_Dec2026.pdf",
+    "patient_id": "PT-1005",
+    "patient_name": "Sofia Alvarez",
+    "document_type": "Annual Wellness Report",
+    "source": "PDF Upload",
+    "uploaded_at": "2026-12-04 10:20",
+    "pages": 2,
+    "status": "Completed",
+    "pipeline_stage": "Indexed in Knowledge Graph",
+    "entities_extracted": 11,
+    "confidence_score": 0.98,
+    "summary": "Hypothyroidism well controlled on Levothyroxine 75 mcg (TSH 2.4 mIU/L). Vitamin D insufficient at 21 ng/mL; Cholecalciferol supplementation continued.",
+    "extracted_entities": {
+      "conditions": ["Hypothyroidism (E03.9)", "Vitamin D Deficiency (E55.9)"],
+      "symptoms": ["Mild fatigue", "Cold intolerance"],
+      "medications": ["Levothyroxine 75 mcg QD", "Cholecalciferol 2000 IU QD"],
+      "labs": ["TSH: 2.4 mIU/L", "25-OH Vitamin D: 21 ng/mL", "Fasting Glucose: 92 mg/dL"]
+    }
+  },
+  {
+    "document_id": "DOC-207",
+    "filename": "David_Kim_Preventive_Labs_Dec2026.pdf",
+    "patient_id": "PT-1006",
+    "patient_name": "David Kim",
+    "document_type": "Preventive Care Note",
+    "source": "PDF Upload",
+    "uploaded_at": "2026-12-05 15:50",
+    "pages": 3,
+    "status": "Processing",
+    "pipeline_stage": "MedGemma NER Extraction",
+    "entities_extracted": 9,
+    "confidence_score": 0.92,
+    "summary": "Prediabetes monitoring (HbA1c 6.2%, fasting glucose 116 mg/dL) and borderline BP 138/84 on Amlodipine 5 mg.",
+    "extracted_entities": {
+      "conditions": ["Essential Hypertension (I10)", "Prediabetes (R73.03)"],
+      "symptoms": ["Occasional morning headaches"],
+      "medications": ["Amlodipine 5 mg QD"],
+      "labs": ["HbA1c: 6.2%", "Fasting Glucose: 116 mg/dL", "BP: 138/84 mmHg"]
+    }
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "summary_metrics": {
+    "total_patients": 6,
+    "total_documents": 7,
+    "total_entities_extracted": 108,
+    "active_risk_alerts": 5,
+    "documentation_gaps": 4,
+    "data_quality_score": 84
+  },
+  "risk_alerts": [
+    {
+      "id": "ALT-01",
+      "patient_id": "PT-1004",
+      "patient_name": "Robert Chen",
+      "severity": "High",
+      "category": "Lab + Medication Risk",
+      "title": "Hyperkalemia (5.3 mEq/L) while on Losartan with CKD Stage 3b",
+      "detail": "eGFR declined to 36 mL/min and serum potassium rose to 5.3 mEq/L. Review ARB dosing and repeat BMP within 7 days.",
+      "source_doc": "DOC-205"
+    },
+    {
+      "id": "ALT-02",
+      "patient_id": "PT-1001",
+      "patient_name": "Eleanor Vance",
+      "severity": "High",
+      "category": "Glycemic Control",
+      "title": "Uncontrolled Diabetes (HbA1c 8.6%, Fasting Glucose 184 mg/dL)",
+      "detail": "Persistent hyperglycemia with active diabetic neuropathy and conflicting Metformin dosage across clinical notes.",
+      "source_doc": "DOC-201"
+    },
+    {
+      "id": "ALT-03",
+      "patient_id": "PT-1002",
+      "patient_name": "Marcus Holloway",
+      "severity": "High",
+      "category": "Cardiovascular Risk",
+      "title": "Elevated LDL (148 mg/dL) in Active Coronary Artery Disease",
+      "detail": "LDL remains more than 2x the secondary prevention target (<70 mg/dL) despite Atorvastatin 40 mg nightly.",
+      "source_doc": "DOC-202"
+    },
+    {
+      "id": "ALT-04",
+      "patient_id": "PT-1003",
+      "patient_name": "Priya Nair",
+      "severity": "Medium",
+      "category": "Respiratory Control",
+      "title": "Eosinophilic Asthma Flare Risk (FEV1/FVC 0.68, Eosinophils 420)",
+      "detail": "Nocturnal wheezing and elevated eosinophils suggest suboptimal controller response.",
+      "source_doc": "DOC-203"
+    },
+    {
+      "id": "ALT-05",
+      "patient_id": "PT-1006",
+      "patient_name": "David Kim",
+      "severity": "Medium",
+      "category": "Preventive Progression",
+      "title": "Rising Fasting Glucose (116 mg/dL) with Prediabetes (HbA1c 6.2%)",
+      "detail": "Lifestyle intervention and 6-month repeat metabolic panel recommended to prevent progression to Type 2 Diabetes.",
+      "source_doc": "DOC-207"
+    }
+  ],
+  "knowledge_insights": [
+    "50% of active patients (3/6) have Type 2 Diabetes Mellitus, and 67% (4/6) show abnormal fasting glucose (>99 mg/dL).",
+    "Metformin is the most frequently prescribed endocrine therapy, appearing in 2 active patient regimens with 1 cross-document dosage contradiction.",
+    "Cardiometabolic overlap: 100% of diabetic patients in the cohort also have comorbid Hypertension, CAD, or CKD.",
+    "Data Doctor flagged 6 actionable record issues across 7 documents, led by medication dosage contradictions and missing allergy profiles."
+  ]
+}
