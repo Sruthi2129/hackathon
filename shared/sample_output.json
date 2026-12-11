@@ -1,0 +1,111 @@
+{
+    "document_id": "DOC001",
+    "patient_id": "DEMO001",
+    "diagnoses": [
+        {
+            "documented_text": "Type 2 diabetes",
+            "clinical_context": "current",
+            "candidate_codes": [],
+            "supporting_evidence": [
+                {
+                    "text": "Type 2 diabetes",
+                    "start": 12,
+                    "end": 27
+                }
+            ],
+            "confidence": null,
+            "coding_status": "review_required",
+            "validation_issues": [
+                "Verified ICD-10-CM reference mapping pending"
+            ]
+        },
+        {
+            "documented_text": "hypertension",
+            "clinical_context": "current",
+            "candidate_codes": [],
+            "supporting_evidence": [
+                {
+                    "text": "hypertension",
+                    "start": 32,
+                    "end": 44
+                }
+            ],
+            "confidence": null,
+            "coding_status": "review_required",
+            "validation_issues": [
+                "Verified ICD-10-CM reference mapping pending"
+            ]
+        },
+        {
+            "documented_text": "chest pain",
+            "clinical_context": "negated",
+            "candidate_codes": [],
+            "supporting_evidence": [
+                {
+                    "text": "chest pain",
+                    "start": 61,
+                    "end": 71
+                }
+            ],
+            "confidence": null,
+            "coding_status": "review_required",
+            "validation_issues": [
+                "Verified ICD-10-CM reference mapping pending"
+            ]
+        },
+        {
+            "documented_text": "asthma",
+            "clinical_context": "historical",
+            "candidate_codes": [],
+            "supporting_evidence": [
+                {
+                    "text": "asthma",
+                    "start": 84,
+                    "end": 90
+                }
+            ],
+            "confidence": null,
+            "coding_status": "review_required",
+            "validation_issues": [
+                "Verified ICD-10-CM reference mapping pending"
+            ]
+        },
+        {
+            "documented_text": "pneumonia",
+            "clinical_context": "uncertain",
+            "candidate_codes": [],
+            "supporting_evidence": [
+                {
+                    "text": "pneumonia",
+                    "start": 115,
+                    "end": 124
+                }
+            ],
+            "confidence": null,
+            "coding_status": "review_required",
+            "validation_issues": [
+                "Verified ICD-10-CM reference mapping pending"
+            ]
+        }
+    ],
+    "contradictions": [],
+    "documentation_gaps": [],
+    "coding_risks": [
+        {
+            "finding": "chest pain",
+            "risk": "Clinical context requires coder review",
+            "severity": "high"
+        },
+        {
+            "finding": "asthma",
+            "risk": "Clinical context requires coder review",
+            "severity": "high"
+        },
+        {
+            "finding": "pneumonia",
+            "risk": "Clinical context requires coder review",
+            "severity": "high"
+        }
+    ],
+    "overall_review_status": "pending_coder_review"
+}

@@ -1,0 +1,8 @@
+
+{
+    "document_id": "DOC001",
+    "patient_id": "DEMO001",
+    "source_type": "clinical_note",
+    "clinical_text": "Patient has Type 2 diabetes and hypertension. Patient denies chest pain. History of asthma is documented. Possible pneumonia is suspected.",
+    "metadata": {}
+}
