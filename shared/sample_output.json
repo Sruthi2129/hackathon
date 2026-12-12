@@ -1,11 +1,144 @@
 {
     "document_id": "DOC001",
     "patient_id": "DEMO001",
+    "reference_dataset": "ICD-10-CM FY2022 hierarchy",
+    "reference_limitation": "Prototype reference only. Not a current FY2027 code validation.",
     "diagnoses": [
         {
             "documented_text": "Type 2 diabetes",
             "clinical_context": "current",
-            "candidate_codes": [],
+            "candidate_codes": [
+                {
+                    "code": "E11",
+                    "description": "Type 2 diabetes mellitus",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Category",
+                    "validation": {
+                        "code": "E11",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "E11",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "E11.0",
+                    "description": "Type 2 diabetes mellitus with hyperosmolarity",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Subcategory",
+                    "validation": {
+                        "code": "E11.0",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "E11.0",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "E11.00",
+                    "description": "Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Subcategory",
+                    "validation": {
+                        "code": "E11.00",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "E11.00",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "E11.01",
+                    "description": "Type 2 diabetes mellitus with hyperosmolarity with coma",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Subcategory",
+                    "validation": {
+                        "code": "E11.01",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "E11.01",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "E11.1",
+                    "description": "Type 2 diabetes mellitus with ketoacidosis",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Subcategory",
+                    "validation": {
+                        "code": "E11.1",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "E11.1",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                }
+            ],
             "supporting_evidence": [
                 {
                     "text": "Type 2 diabetes",
@@ -13,16 +146,144 @@
                     "end": 27
                 }
             ],
-            "confidence": null,
             "coding_status": "review_required",
-            "validation_issues": [
-                "Verified ICD-10-CM reference mapping pending"
-            ]
+            "validation_issues": []
         },
         {
             "documented_text": "hypertension",
             "clinical_context": "current",
-            "candidate_codes": [],
+            "candidate_codes": [
+                {
+                    "code": "G93.2",
+                    "description": "Benign intracranial hypertension",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Subcategory",
+                    "validation": {
+                        "code": "G93.2",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "G93.2",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "H40.05",
+                    "description": "Ocular hypertension",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Subcategory",
+                    "validation": {
+                        "code": "H40.05",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "H40.05",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "H40.051",
+                    "description": "Ocular hypertension, right eye",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Billable/Detail",
+                    "validation": {
+                        "code": "H40.051",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "H40.051",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "H40.052",
+                    "description": "Ocular hypertension, left eye",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Billable/Detail",
+                    "validation": {
+                        "code": "H40.052",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "H40.052",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                },
+                {
+                    "code": "H40.053",
+                    "description": "Ocular hypertension, bilateral",
+                    "reference_fiscal_year": "FY2022",
+                    "reference_level": "Billable/Detail",
+                    "validation": {
+                        "code": "H40.053",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    },
+                    "coding_status": "review_required",
+                    "matching_method": "primary_description_match",
+                    "reference_validation": {
+                        "code": "H40.053",
+                        "format_valid": true,
+                        "found_in_fy2022_reference": true,
+                        "reference_fiscal_year": "FY2022",
+                        "change_history": [],
+                        "validation_status": "review_required",
+                        "message": "Code exists in the FY2022 reference. Current-year validity, billable status, and coding accuracy still require verification and coder review."
+                    }
+                }
+            ],
             "supporting_evidence": [
                 {
                     "text": "hypertension",
@@ -30,11 +291,8 @@
                     "end": 44
                 }
             ],
-            "confidence": null,
             "coding_status": "review_required",
-            "validation_issues": [
-                "Verified ICD-10-CM reference mapping pending"
-            ]
+            "validation_issues": []
         },
         {
             "documented_text": "chest pain",
@@ -47,10 +305,9 @@
                     "end": 71
                 }
             ],
-            "confidence": null,
             "coding_status": "review_required",
             "validation_issues": [
-                "Verified ICD-10-CM reference mapping pending"
+                "Finding is not documented as current; coding review required."
             ]
         },
         {
@@ -64,10 +321,9 @@
                     "end": 90
                 }
             ],
-            "confidence": null,
             "coding_status": "review_required",
             "validation_issues": [
-                "Verified ICD-10-CM reference mapping pending"
+                "Finding is not documented as current; coding review required."
             ]
         },
         {
@@ -81,10 +337,9 @@
                     "end": 124
                 }
             ],
-            "confidence": null,
             "coding_status": "review_required",
             "validation_issues": [
-                "Verified ICD-10-CM reference mapping pending"
+                "Finding is not documented as current; coding review required."
             ]
         }
     ],
@@ -93,17 +348,17 @@
     "coding_risks": [
         {
             "finding": "chest pain",
-            "risk": "Clinical context requires coder review",
+            "risk": "Clinical context requires coder review.",
             "severity": "high"
         },
         {
             "finding": "asthma",
-            "risk": "Clinical context requires coder review",
+            "risk": "Clinical context requires coder review.",
             "severity": "high"
         },
         {
             "finding": "pneumonia",
-            "risk": "Clinical context requires coder review",
+            "risk": "Clinical context requires coder review.",
             "severity": "high"
         }
     ],
